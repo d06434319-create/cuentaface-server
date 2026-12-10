@@ -1,0 +1,1 @@
+{"description":"Servidor externo de CuentaFace: guarda plantillas faciales (números, nunca fotos) y copias cifradas de bóvedas para entrar desde otro dispositivo solo con el rostro.","engines":{"node":">=22"},"license":"UNLICENSED","main":"server.js","name":"cuentaface-server","private":true,"scripts":{"start":"node server.js","test":"bash test.sh"},"version":"1.0.0"}

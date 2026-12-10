@@ -1,0 +1,17 @@
+# Render.com — servicio web gratuito (sin tarjeta).
+# Sube esta carpeta a un repositorio de GitHub y crea en Render un
+# "Web Service" desde ese repo, o usa el botón Deploy to Render.
+# Plan Free: se duerme tras ~15 min sin uso (el primer arranque tarda
+# ~30-60 s) y el disco es efímero: los datos se pierden si Render
+# reinicia o redespliega el servicio. Para datos duraderos usa un
+# Persistent Disk (de pago) o Fly.io con volumen (ver fly.toml).
+services:
+  - type: web
+    name: cuentaface-server
+    runtime: node
+    plan: free
+    buildCommand: "npm install --omit=dev || true"
+    startCommand: "node server.js"
+    envVars:
+      - key: NODE_ENV
+        value: production
